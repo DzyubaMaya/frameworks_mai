@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,ROC-AUC,F1,Precision,Recall,Accuracy,MAE,RMSE,R2
+lab_01,KNN,classification,baseline,KNeighborsClassifier(),0.7551887158025266,0.4938650306748466,0.579136690647482,0.4304812834224599,0.765791341376863,,,
+lab_01,KNN,regression,baseline,KNeighborsRegressor(),,,,,,70.66999691643541,112.65280367649234,0.0904394869904438
+lab_01,KNN,classification,improved,"KNN(n_neighbors=150, p=1, weights=uniform) + FE + scaler, threshold=0.360",0.8426541631145211,0.637911464245176,0.5542406311637081,0.7513368983957219,0.7735982966643009,,,
+lab_01,KNN,regression,improved,"KNN(n_neighbors=20, p=1, weights=distance) + FE + TE + scaler + log(price)",,,,,,45.45228518261827,86.29742145812699,0.46624343840056337
+lab_01,KNN,classification,custom,"MyKNN(k=5, uniform, p=2)",0.755698933064662,0.4938650306748466,0.579136690647482,0.4304812834224599,0.765791341376863,,,
+lab_01,KNN,regression,custom,"MyKNN(k=5, uniform, p=2)",,,,,,70.6689690615685,112.65242958798198,0.09044552777347503
+lab_01,KNN,classification,custom_improved,"MyKNN(n_neighbors=150, p=1, weights=uniform) + FE + scaler, threshold=0.360",0.8426373711539951,0.637911464245176,0.5542406311637081,0.7513368983957219,0.7735982966643009,,,
+lab_01,KNN,regression,custom_improved,"MyKNN(n_neighbors=20, p=1, weights=distance) + FE + TE + scaler + log(price)",,,,,,45.452285182618276,86.29742145812698,0.4662434384005635

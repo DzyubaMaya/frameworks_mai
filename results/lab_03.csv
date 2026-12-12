@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,ROC-AUC,F1,Precision,Recall,Accuracy,MAE,RMSE,R2
+lab_03,Decision Tree,classification,baseline,DecisionTreeClassifier(),0.6465305226174791,0.47989276139410186,0.48118279569892475,0.4786096256684492,0.7246273953158269,,,
+lab_03,Decision Tree,regression,baseline,DecisionTreeRegressor(),,,,,,67.55175249254805,123.63181082536852,-0.0954890705445357
+lab_03,Decision Tree,classification,improved,"Tree(class_weight=None, max_depth=8, min_samples_leaf=100) + FE, threshold=0.300",0.8392893125629698,0.6244343891402715,0.5411764705882353,0.7379679144385026,0.7643718949609652,,,
+lab_03,Decision Tree,regression,improved,"Tree(max_depth=10, min_samples_leaf=20) + FE + TE + log(price)",,,,,,46.798736412316444,88.9369577042046,0.4330925987571894
+lab_03,Decision Tree,classification,custom,MyDecisionTree(),0.6758634942778164,0.5235602094240838,0.5128205128205128,0.5347593582887701,0.7416607523066004,,,
+lab_03,Decision Tree,regression,custom,MyDecisionTree(),,,,,,67.67257683215131,124.25840524704972,-0.1066215909170225
+lab_03,Decision Tree,classification,custom_improved,"MyTree(class_weight=None, max_depth=8, min_samples_leaf=100) + FE, threshold=0.300",0.8407695884677981,0.6258503401360545,0.5433070866141733,0.7379679144385026,0.765791341376863,,,
+lab_03,Decision Tree,regression,custom_improved,"MyTree(max_depth=10, min_samples_leaf=20) + FE + TE + log(price)",,,,,,46.57814156585365,88.45214873518428,0.4392563510928287

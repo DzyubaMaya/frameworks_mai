@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,ROC-AUC,F1,Precision,Recall,Accuracy,MAE,RMSE,R2
+lab_04,Random Forest,classification,baseline,RandomForestClassifier(),0.8247358495440337,0.565597667638484,0.6217948717948718,0.5187165775401069,0.7885024840312278,,,
+lab_04,Random Forest,regression,baseline,RandomForestRegressor(),,,,,,49.895687634905954,87.70574099308165,0.44868014593459804
+lab_04,Random Forest,classification,improved,"RF(300, min_samples_leaf=20, max_features=sqrt, max_depth=6, class_weight=None) + FE, threshold=0.349",0.8455501304606163,0.6365740740740741,0.5612244897959183,0.7352941176470589,0.7771469127040455,,,
+lab_04,Random Forest,regression,improved,"RF(300, min_samples_leaf=1, max_features=sqrt, max_depth=None) + FE + TE + log(price)",,,,,,43.18730797392343,84.42869161439478,0.489109641811281
+lab_04,Random Forest,classification,custom,MyRandomForest(100),0.8361905500012918,0.5812220566318927,0.6565656565656566,0.5213903743315508,0.8005677785663591,,,
+lab_04,Random Forest,regression,custom,MyRandomForest(100),,,,,,50.45159008168999,88.44145390601014,0.43939194293692685
+lab_04,Random Forest,classification,custom_improved,"MyRF(300, min_samples_leaf=20, max_features=sqrt, max_depth=6, class_weight=None) + FE, threshold=0.349",0.845282750781472,0.6339181286549708,0.5634095634095634,0.7245989304812834,0.7778566359119943,,,
+lab_04,Random Forest,regression,custom_improved,"MyRF(300, min_samples_leaf=1, max_features=sqrt, max_depth=None) + FE + TE + log(price)",,,,,,43.390988062571616,84.87847010549184,0.48365179174757256

@@ -1,0 +1,9 @@
+lab,algorithm,task,stage,model,ROC-AUC,F1,Precision,Recall,Accuracy,MAE,RMSE,R2
+lab_05,Gradient Boosting,classification,baseline,GradientBoostingClassifier(),0.8421710713270816,0.572289156626506,0.6551724137931034,0.5080213903743316,0.7984386089425124,,,
+lab_05,Gradient Boosting,regression,baseline,GradientBoostingRegressor(),,,,,,51.39043684173649,90.4141840470053,0.4141037437786734
+lab_05,Gradient Boosting,classification,improved,"GB(subsample=0.6, n_estimators=500, min_samples_leaf=10, max_depth=2, learning_rate=0.02) + FE, threshold=0.314",0.8473442868583533,0.6357466063348416,0.5509803921568628,0.7513368983957219,0.7714691270404542,,,
+lab_05,Gradient Boosting,regression,improved,"GB(subsample=1.0, n_estimators=300, min_samples_leaf=30, max_depth=6, learning_rate=0.05) + FE + TE + log(price)",,,,,,43.70647481683408,84.50916882513337,0.4881352188845629
+lab_05,Gradient Boosting,classification,custom,"MyGradientBoosting(100, lr=0.1, depth=3)",0.8432767573432536,0.5739910313901345,0.6508474576271186,0.5133689839572193,0.7977288857345636,,,
+lab_05,Gradient Boosting,regression,custom,"MyGradientBoosting(100, lr=0.1, depth=3)",,,,,,51.355462653075925,90.33628901247869,0.4151128498173349
+lab_05,Gradient Boosting,classification,custom_improved,"MyGB(subsample=0.6, n_estimators=500, min_samples_leaf=10, max_depth=2, learning_rate=0.02) + FE, threshold=0.314",0.8472732439484358,0.6348122866894198,0.5524752475247525,0.7459893048128342,0.7721788502484032,,,
+lab_05,Gradient Boosting,regression,custom_improved,"MyGB(subsample=1.0, n_estimators=300, min_samples_leaf=30, max_depth=6, learning_rate=0.05) + FE + TE + log(price)",,,,,,43.71274734184494,84.353923151513,0.49001411094663627
